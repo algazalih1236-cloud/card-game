@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory Card Game - Edukasi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <p class="eyebrow">GAME EDUKASI INTERAKTIF</p>
+      <h1>Memory Card Game</h1>
+      <p class="subtitle">Cocokkan 50 kartu pertanyaan dengan pasangan jawabannya.</p>
+    </header>
+
+    <section id="home" class="panel">
+      <div class="illustration" aria-hidden="true"><span>?</span><span>?</span><span>?</span></div>
+      <h2>Uji daya ingat dan pengetahuanmu!</h2>
+      <p class="description">Temukan pasangan kartu pertanyaan dan jawaban yang sesuai. Selesaikan semua 50 pasangan untuk menamatkan permainan.</p>
+      <div class="rules">
+        <h3>Cara bermain</h3>
+        <ol>
+          <li>Tekan tombol Mulai Game.</li>
+          <li>Buka dua kartu secara bergantian.</li>
+          <li>Cocokkan pertanyaan dengan jawaban yang tepat.</li>
+          <li>Pasangan benar akan tetap terbuka dan menambah skor.</li>
+          <li>Selesaikan semua pasangan untuk melihat hasil akhir.</li>
+        </ol>
+      </div>
+      <button id="startBtn" class="primary">Mulai Game</button>
+    </section>
+
+    <section id="game" class="hidden">
+      <div class="stats">
+        <div class="stat"><span>Skor</span><strong id="score">0</strong></div>
+        <div class="stat"><span>Pasangan</span><strong id="matched">0/50</strong></div>
+        <div class="stat"><span>Percobaan</span><strong id="moves">0</strong></div>
+        <div class="stat"><span>Waktu</span><strong id="timer">00:00</strong></div>
+      </div>
+      <div class="game-heading">
+        <p id="feedback" aria-live="polite">Pilih dua kartu untuk mencari pasangan.</p>
+        <button id="restartBtn" class="secondary">Ulangi</button>
+      </div>
+      <div id="board" class="board" aria-label="Papan kartu"></div>
+    </section>
+
+    <section id="result" class="panel hidden">
+      <p class="eyebrow">PERMAINAN SELESAI</p>
+      <h2>Hebat! Semua pasangan ditemukan.</h2>
+      <div class="final-score" id="finalScore">0</div>
+      <p id="resultText"></p>
+      <div class="result-details">
+        <span>Total pasangan<strong id="finalMatched">50</strong></span>
+        <span>Total percobaan<strong id="finalMoves">0</strong></span>
+        <span>Waktu<strong id="finalTime">00:00</strong></span>
+      </div>
+      <button id="playAgainBtn" class="primary">Main Kembali</button>
+    </section>
+
+    <footer>Memory Card Game • HTML, CSS, dan JavaScript</footer>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
